@@ -1,4 +1,4 @@
-# Welcome to the HPECM-Commuinity wiki!
+# Welcome to the HPECM-Community wiki!
 ## Welcome
 To start with this site is mostly about sample code for the .Net SDK.  It may become more than this depending on interest and time.
 
